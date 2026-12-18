@@ -1,0 +1,11 @@
+// The Cap widget renders in a shadow root and only takes colours through its
+// own custom properties, so map them to the active Discourse colour palette.
+cap-widget {
+  --cap-background: var(--secondary);
+  --cap-color: var(--primary);
+  --cap-border-color: var(--primary-low-mid);
+  --cap-border-radius: var(--d-input-border-radius);
+  --cap-spinner-color: var(--tertiary);
+  --cap-spinner-background-color: var(--primary-low);
+  --cap-font: var(--font-family);
+}

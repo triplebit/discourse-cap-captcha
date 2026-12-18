@@ -1,0 +1,19 @@
+discourse_cap_captcha:
+  cap_captcha_enabled:
+    default: true
+    client: true
+  cap_captcha_instance_url:
+    default: ""
+    client: true
+    regex: '\Ahttps://[^\s/?#:@]+(/[^\s?#]*)?\z'
+    regex_error: "site_settings.errors.invalid_cap_captcha_instance_url"
+  cap_captcha_site_key:
+    default: ""
+    client: true
+  cap_captcha_secret_key:
+    default: ""
+    client: false
+    secret: true
+  cap_captcha_self_hosted_widget:
+    default: false
+    client: true

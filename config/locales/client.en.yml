@@ -1,0 +1,10 @@
+en:
+  js:
+    discourse_cap_captcha:
+      load_failed: "The CAPTCHA could not be loaded. If this problem persists, please contact a site administrator."
+
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          discourse_cap_captcha: "Cap CAPTCHA"

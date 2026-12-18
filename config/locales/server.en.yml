@@ -1,0 +1,13 @@
+en:
+  dashboard:
+    problem:
+      cap_captcha_configuration: "Cap is the selected CAPTCHA provider, but it cannot verify signups. Check that the Cap CAPTCHA plugin is enabled and that `cap_captcha_instance_url`, `cap_captcha_site_key` and `cap_captcha_secret_key` are set."
+
+  site_settings:
+    errors:
+      invalid_cap_captcha_instance_url: "The Cap instance URL must be an HTTPS URL without a port or query string, such as https://cap.example.com"
+    cap_captcha_enabled: "Make <a target='blank' href='https://trycap.dev'>Cap</a> available as a CAPTCHA provider. To use it, also enable the Captcha plugin and set `discourse_captcha_provider` to `cap`."
+    cap_captcha_instance_url: "HTTPS URL of your self-hosted Cap server, such as https://cap.example.com. It must use a hostname and the standard HTTPS port, and both visitors' browsers and this Discourse server must be able to reach it."
+    cap_captcha_site_key: "Site key from the Key settings page of your Cap dashboard"
+    cap_captcha_secret_key: "Secret key from the Key settings page of your Cap dashboard. This is not the dashboard's admin key."
+    cap_captcha_self_hosted_widget: "Load the Cap widget script and its WebAssembly solvers from your Cap server instead of jsDelivr. Requires “Serve widget files from this server” to be turned on in your Cap instance settings."
